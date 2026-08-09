@@ -1,0 +1,16 @@
+[versions]
+kotlin = "2.4.10"
+agp = "9.3.1"
+libxposed = "102.0.0"
+ezhooktool = "1.1.3"
+annotation = "1.10.0"
+
+[libraries]
+libxposedApi = { module = "io.github.libxposed:api", version.ref = "libxposed" }
+ezhookCore = { module = "io.github.lingqiqi5211.ezhooktool:core", version.ref = "ezhooktool" }
+ezhookXposed102 = { module = "io.github.lingqiqi5211.ezhooktool:hook-xposed-102", version.ref = "ezhooktool" }
+annotation = { module = "org.jetbrains:annotations", version.ref = "annotation" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }

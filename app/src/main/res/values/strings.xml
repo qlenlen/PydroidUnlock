@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pydroid Premium</string>
+    <string name="xposed_desc">解锁 Pydroid 3 Premium（付费功能），基于 libxposed API 102 重写</string>
+</resources>
